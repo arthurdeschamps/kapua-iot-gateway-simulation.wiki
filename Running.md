@@ -25,12 +25,11 @@ Running **simulator** and **data-transmitter**
  Go to **simulator** directory and run:
 	
 	    $ mvn exec:java
-	
- Go to **data-transmitter** directory and run:
-	
-	    $ mvn exec:java
-	   
-	That's it !
+    Go to **data-transmitter** directory and run:
+
+       $ mvn exec:java
+
+    That's it !
  - **The IDE way**
   If you have access to **IntelliJ idea** (or similar), you can import the global project in the IDE and simply run the two modules **simulator** and **data-transmitter** (no matter the order). No specific option is required, just run the main class for both module.
   
@@ -39,7 +38,7 @@ Running **simulator** and **data-transmitter**
 
         $ java -jar simulator-1.0-SNAPSHOT-jar-with-dependencies.jar
 
- Go to directory **data-transmitter/target** and run:
+    Go to directory **data-transmitter/target** and run:
  
         $ java -jar data-transmitter-1.0-SNAPSHOT-jar-with-dependencies.jar 
 

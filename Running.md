@@ -26,9 +26,9 @@ Running **simulator** and **data-transmitter**
 	
 	    $ mvn exec:java
 	
-	Go to **data-transmitter** directory and run:
+ Go to **data-transmitter** directory and run:
 	
-		$ mvn exec:java
+	    $ mvn exec:java
 	   
 	That's it !
  - **The IDE way**
@@ -59,7 +59,7 @@ Go to **webapp-angular/build/web/** and open index.html in any browser you desir
 	        $ pub serve --port 8082
 	and open localhost:8082 in Dartium.
 	
-		*Note that you can choose another port, but neither 8080 or 8081 will be available if you have **kapua-console** and **kapua-api** running on their default ports.*
+	*Note that you can choose another port, but neither 8080 or 8081 will be available if you have **kapua-console** and **kapua-api** running on their default ports.*
 
 - **The IDE way**
 Using **WebStorm** you can simply run the built-in configuration called "index.html".

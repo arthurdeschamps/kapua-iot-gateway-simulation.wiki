@@ -1,6 +1,3 @@
-Technical overview
-=======
-
 Introduction
 -------
 There are basically three main blocks in this simulation. **Simulator** and **data-transmitter** are both entirely written in Java. They are both maven modules. The third one is a frontend application, **webapp-angular**, that is coded in Dart using the AngularDart framework.

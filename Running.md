@@ -1,6 +1,3 @@
-Running the simulation
-=======
-
 Running the **Kapua** services
 -------
 If you haven't already, take a look at [these instructions](https://github.com/eclipse/kapua/tree/develop/assembly).

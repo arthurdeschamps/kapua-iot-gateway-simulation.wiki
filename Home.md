@@ -1,5 +1,3 @@
-Supply chain control simulation - General information
-=======
 ## What is this simulation about ? ##
 This supply chain control simulation (SCCS) is a showcase for [Kapua](https://eclipse.org/kapua/). What is Kapua ? As stated on welcome page of the platform's website :
 
